@@ -33,7 +33,7 @@ const char *keywords[] =
 const int num_keywords = sizeof(keywords) / sizeof(keywords[0]);
 const int num_operators = sizeof(operators) / sizeof(operators[0]);
 
-// This is a comment above a function :D
+
 int main(int argc, char *argv[])
 {
    if(argc<2)
